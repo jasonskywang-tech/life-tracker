@@ -1,0 +1,1 @@
+{"name":"生活记录","short_name":"生活记录","description":"记录运动、饮水、咖啡的个人生活助手","start_url":"/life-tracker/","display":"standalone","background_color":"#FFF5F5","theme_color":"#E8634A","lang":"zh-CN","scope":"/life-tracker/","orientation":"portrait","icons":[{"src":"icons/icon-192.png","sizes":"192x192","type":"image/png"},{"src":"icons/icon-512.png","sizes":"512x512","type":"image/png"}]}
